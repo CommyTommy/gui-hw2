@@ -1,3 +1,12 @@
+/*
+File: pacific.css
+GUI Assignment: Style a Site with External CSS
+Thomas Martin, UMass Lowell Computer Science, Thomas_martin3@student.uml.edu
+Date: 5/28/2026
+Desc: A CSS file that styles index.html externally without making any changes to index.html
+and having it be style the exact same way as its stylied in the HW2 PDF Screen Shot
+*/
+
 header, hgroup, nav, footer, figure, figcaption, aside, section, article {
 	display: block;
 }
