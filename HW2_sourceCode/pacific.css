@@ -1,0 +1,109 @@
+header, hgroup, nav, footer, figure, figcaption, aside, section, article {
+	display: block;
+}
+body {
+	background-color: #00569f;
+	color: #666666;
+	font-family: Arial, Helvetica, sans-serif;
+	background-image: url("ptrbackground.jpg");
+	background-repeat: repeat-x;
+
+}
+
+nav ul {
+	font-size: 1.2em;
+	list-style-type: none;
+}
+
+nav a {
+	color: #000234;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+nav a:visited {
+	color: #344873;
+}
+nav a:hover {
+	color: #FFFFFF;
+}
+
+h1 {
+	margin-bottom: 0;
+	margin-top: 0;
+	padding: 10px;
+}
+h2 {
+	color: #3399CC;
+	margin-top: 0;
+}
+h1,
+h2 {
+	font-family: Georgia, "Times New Roman", serif;
+}
+#contact {
+	font-size: 90%;
+}
+dt {
+	color: #000033;
+}
+footer {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+#wrapper {
+	width: 80%;
+	min-width: 600px;
+	margin: auto;
+	overflow: auto;
+	background-color: #90C8E3;
+}
+
+nav {
+	float: left;
+	width: 200px;
+	background-color: #90C8E3;
+}
+
+header {
+	background-color: #000234;
+	background-image: url("sunset.jpg");
+	background-repeat: repeat-y;
+	background-position: right;
+	color: white;
+
+}
+
+footer {
+	background-color: #FFFFFF;
+	font-family: Georgia, "Times New Roman", serif;
+	margin-left: 200px;
+	padding: 2%;
+	font-style: italic;
+}
+
+#content {
+	background-color: #FFFFFF;
+	margin-left: 200px;
+	padding: 2%;
+}
+
+#content li {
+	list-style-image: url('marker.gif');
+	list-style-position: inside;
+
+}
+
+#content img {
+	float: left;
+	margin-right: 2%;
+}
+
+.resort {
+	font-weight: bold;
+	color: #3399CC;
+}
+
+#contact {
+	clear: left;
+}
